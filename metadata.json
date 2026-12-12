@@ -1,0 +1,6 @@
+{
+  "name": "Student Task & Deadline Java GUI Studio",
+  "description": "Interactive Java Swing GUI simulator, runnable Java source code generator, and UML traceability workspace for the Student Task and Deadline Reminder System.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
